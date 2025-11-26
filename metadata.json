@@ -1,0 +1,7 @@
+{
+  "name": "์New AutoMate - Smart Car Expense Tracker",
+  "description": "A comprehensive car expense tracking system with AI-powered receipt scanning, maintenance reminders, and intelligent vehicle analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
